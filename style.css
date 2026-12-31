@@ -1,0 +1,383 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, sans-serif;
+    padding-top:80px;
+}
+
+header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 50px;
+    background:#ff69b4;
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    z-index:1000;
+}
+
+header h2{
+    color:white;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:20px;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:yellow;
+}
+/* Hero Section */
+
+.hero{
+    height:90vh;
+    background:linear-gradient(rgba(0,0,0,0.4),
+    rgba(0,0,0,0.4)),
+    url("https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=1500&q=80");
+
+    background-size:cover;
+    background-position:center;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    text-align:center;
+    color:white;
+}
+
+.hero-content h1{
+    font-size:55px;
+    margin-bottom:20px;
+}
+
+.hero-content p{
+    font-size:20px;
+    margin-bottom:30px;
+}
+
+.btn{
+    background:#ff69b4;
+    color:white;
+    text-decoration:none;
+    padding:15px 35px;
+    border-radius:30px;
+    font-size:18px;
+    font-weight:bold;
+}
+
+.btn:hover{
+    background:#ff1493;
+}
+/* About Section */
+
+.about{
+    padding:80px 100px;
+    text-align:center;
+    background:#fff5f8;
+}
+
+.about h2{
+    font-size:40px;
+    color:#ff1493;
+    margin-bottom:25px;
+}
+
+.about p{
+    font-size:20px;
+    line-height:1.8;
+    color:#555;
+    max-width:900px;
+    margin:auto;
+}
+/* Services Section */
+
+.services{
+    padding:80px 50px;
+    background:#ffffff;
+    text-align:center;
+}
+
+.services h2{
+    font-size:40px;
+    color:#ff1493;
+    margin-bottom:40px;
+}
+
+.service-container{
+    display:flex;
+    justify-content:center;
+    gap:25px;
+    flex-wrap:wrap;
+}
+
+.card{
+    width:250px;
+    background:#fff5f8;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card h3{
+    margin-bottom:15px;
+    color:#ff1493;
+}
+
+.card p{
+    color:#555;
+    line-height:1.6;
+}
+/* Why Choose Us */
+
+.why-us{
+    padding:80px 50px;
+    background:#fff5f8;
+    text-align:center;
+}
+
+.why-us h2{
+    font-size:40px;
+    color:#ff1493;
+    margin-bottom:40px;
+}
+
+.why-container{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:25px;
+}
+
+.why-card{
+    width:260px;
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+.why-card:hover{
+    transform:translateY(-10px);
+}
+
+.why-card h3{
+    color:#ff1493;
+    margin-bottom:15px;
+}
+
+.why-card p{
+    color:#555;
+    line-height:1.6;
+}
+/* Testimonials */
+
+.testimonials{
+    padding:80px 50px;
+    text-align:center;
+    background:#ffffff;
+}
+
+.testimonials h2{
+    font-size:40px;
+    color:#ff1493;
+    margin-bottom:40px;
+}
+
+.testimonial-container{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:25px;
+}
+
+.testimonial-card{
+    width:300px;
+    background:#fff5f8;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+.testimonial-card:hover{
+    transform:translateY(-10px);
+}
+
+.testimonial-card p{
+    font-style:italic;
+    color:#555;
+    margin-bottom:20px;
+}
+
+.testimonial-card h4{
+    color:#ff1493;
+}
+/* FAQ */
+
+.faq{
+    padding:80px 50px;
+    background:#fff5f8;
+    text-align:center;
+}
+
+.faq h2{
+    font-size:40px;
+    color:#ff1493;
+    margin-bottom:40px;
+}
+
+.faq-container{
+    max-width:900px;
+    margin:auto;
+}
+
+.faq-item{
+    background:white;
+    padding:20px;
+    margin-bottom:20px;
+    border-radius:12px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    text-align:left;
+}
+
+.faq-item h3{
+    color:#ff1493;
+    margin-bottom:10px;
+}
+
+.faq-item p{
+    color:#555;
+    line-height:1.6;
+}
+/* Contact Section */
+
+.contact{
+    padding:80px 50px;
+    text-align:center;
+    background:white;
+}
+
+.contact h2{
+    color:#ff1493;
+    font-size:40px;
+    margin-bottom:40px;
+}
+
+.contact-container{
+    display:flex;
+    justify-content:center;
+    gap:40px;
+    flex-wrap:wrap;
+}
+
+.contact-info{
+    width:350px;
+    text-align:left;
+}
+
+.contact-info p{
+    margin:15px 0;
+    color:#555;
+}
+
+.contact-form{
+    width:400px;
+}
+
+.contact-form input,
+.contact-form textarea{
+    width:100%;
+    padding:12px;
+    margin-bottom:15px;
+    border:1px solid #ddd;
+    border-radius:8px;
+}
+
+.contact-form button{
+    width:100%;
+    padding:12px;
+    background:#ff1493;
+    color:white;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+    font-size:16px;
+}
+
+.contact-form button:hover{
+    background:#e01182;
+}
+/* Footer */
+
+footer{
+    background:#ff1493;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+.booking{
+    padding:60px 20px;
+    text-align:center;
+    background:#fff5f8;
+}
+
+.booking h2{
+    color:#d63384;
+    margin-bottom:20px;
+}
+
+.booking form{
+    max-width:500px;
+    margin:auto;
+}
+
+.booking input,
+.booking select,
+.booking textarea{
+    width:100%;
+    padding:12px;
+    margin:10px 0;
+    border:1px solid #ccc;
+    border-radius:8px;
+    font-size:16px;
+}
+
+.booking button{
+    background:#d63384;
+    color:white;
+    border:none;
+    padding:12px 30px;
+    border-radius:25px;
+    cursor:pointer;
+    font-size:16px;
+}
+
+.booking button:hover{
+    background:#b62d70;
+}
+section{
+    scroll-margin-top:100px;
+}
+html{
+    scroll-behavior: smooth;
+}
+
+section{
+    scroll-margin-top:100px;
+}
